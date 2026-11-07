@@ -7,7 +7,6 @@ A lightweight, fast, and minimal to-do app built with Flutter. Create tasks, mar
 - Minimal and responsive UI
 - Splash/startup screen
 
-
 ```
 ## Tech Stack
 - Flutter (Dart)
